@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    console.log(typeof(data))
+    //arithmetic operator 
+    let x= 10;
+    let y= 3;
+    console.log(x + y);
+    console.log(x - y);
+    console.log(x * y);
+    console.log(x ** y);
+    console.log(x / y);
+    console.log(x % y);
+    x++;
+    console.log(x);
+    x--;
+    console.log(x);
+    ++y;
+    console.log(y);
+    --y;
+    console.log(y);
+    //comparison operator
+    let a= 10;
+    let b= 20;
+    console.log(a > b);
+    console.log(a < b);
+    console.log(a >= b);
+    console.log(a <= b);
+    console.log(a == b);//checks only the value
+    console.log(a === b);//check both value & variable
+    console.log(a != b);
+    console.log(a !== b);
+    //assignment operator 
+    let c= 10;
+    c +=5;
+    console.log(c);
+    c -=3;
+    console.log(c);
+    c *=2;
+    console.log(c);
+    c /=4;
+    console.log(c);
+    c %=7;
+    console.log(c);
+    c **=2;
+    console.log(c);
+    let d=10;
+    let e=20;
+    console.log(d>5 && e>=10);
+    console.log(d>5 || e>=10);
+    console.log(!(d>5));
+    //?? Nullish coalescing operator
+    // //?.optional chaining operator
+    let h =null;
+    let i="hello";
+    console.log(h ?? i);
+    console.log(h?.i);
+    //if statement
+    let age=25;
+    if(age>=18)
+    {
+        console.log("Your are eligible");
+    }
+
+        else 
+        {
+            ("Your not are eligible")
+        };
+    //if-else-statement
+    let marks=75;
+    if(marks >=90)
+    {
+       console.log("Grade A+") 
+    }
+    else if(marks >=80)
+    {
+
+        console.log("Grade A") 
+    }
+    else if(marks >=70)
+    {
+        console.log("Grade B") 
+    }
+    else
+    {
+        console.log("Grade C")
+    }
+    //switch tatement
+    let day=3;
+    switch (day)
+    {
+        case 1:
+            console.log("Today is Monday ");
+            break;
+        case 2:
+            console.log("Today is tuesday");
+            break;
+         case 3:
+            console.log("Today is wednesday");
+            break;
+        case 4:
+            console.log("Today is thursday");
+            break;
+        case 5:
+            console.log("Today is firday");
+            break;
+        case 6:
+            console.log("Today is saturday");
+            break;
+        case 7:
+            console.log("Today is sunday");
+            break;
+            default:
+                console.log("Invalid day")
+}
+//loop statement 
+//for loop 
+for(let step=0; step <5;step++)
+{
+console.log("Walking each one step ")
+} 
+//while loop 
+let n=0;
+let m=0;
+while(n<3)   
+{
+    n++;
+    m+=n;
+    console.log(m);
+}
+//do while loop 
+let p=0;
+do{
+p+=1;
+console.log("value of p",p)
+}while(p<5);
+//function declaration 
+function greet(name)
+{
+    console.log('Hello, ${name}!');
+}
+greet("priya")
+const greet2=function(name){
+    console.log(`hello`,name,"how are you?");
+};
+greet2("priya")
+// ()=>{}
+const greet3=(name)=>{
+    console.log(`hello`,name);
+};
+greet3("priya")
+//function example  
+function sum(a,b){
+    return a+b;
+}
+    console.log(sum(5,6));
+    console.log(sum("hi",'there'));
+//Array 
+let fruits=["Apple", "Banana", "Cherry"]
+console.log(fruits);
+//push
+fruits.push("Orange");
+console.log(fruits);
+//pop
+fruits.pop();
+console.log(fruits);
+//unshift
+fruits.unshift("Strawberry");
+console.log(fruits);
+//shift
+fruits.shift();
+console.log(fruits);
+//splice() add in between the array
+fruits.splice(2,0,"lemmon","kiwi");
+console.log(fruits);
+fruits.splice(0,1);
+//slice()
+const citrus=fruits.slice(1);
+console.log(citrus);
+//joining two array 
+let f=[1,2,3]
+let g=[4,5,6]
+const j=f.concat(g)
+console.log(j)
+//spread and rest operators
+console.log(f,...g)
+//creating an object 
+let person={
+firstName:"Priya",
+lastName:"Venkat",
+age:19,
+occupation: "Data Analyst",
+};
+console.log(person);
+//accessingobjectproperties
+console.log(person.firstName);
+console.log(person.lastName);
+console.log(person.age);
+console.log(person.occupation);
+</script>
+</body>
+</html>

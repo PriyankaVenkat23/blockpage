@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: aquamarine;
+  }
+  
+  header {
+    background: rgb(154, 154, 216);
+    color:black;
+    text-align: center;
+    padding: 2rem ;
+  }
+   nav {
+    background: #3dcaa9;
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+  }
+  .content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 4rem;
+    background-color: bisque;
+    justify-items: center;
+  }
+  .post img {
+    width: 50%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 1rem;
+    border: 3px sienna;
+  }
+  footer {
+    background: #3b7a6b;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 1rem;
+  }
